@@ -1,0 +1,25 @@
+# Brightwave Systems - Annual Report 2023
+
+## Overview
+Brightwave Systems is a enterprise software vendor. This report covers the financial year 2023. The company operates three business lines: Cloud Platform, Analytics Suite and Support Services.
+
+## Revenue
+Total revenue for Brightwave Systems in 2023 was $1,843.7 million. Revenue changed by 6.9% compared with the prior year, driven by pricing and volume in the core business lines.
+
+## Profitability
+In 2023, Brightwave Systems reported an operating margin of 12.2% and net income of $151.3 million. Operating income reached $224.9 million for the year.
+
+## Cash Flow
+Cash flow from operations at Brightwave Systems was $161.5 million in 2023. Capital expenditure totalled $106.1 million. The board declared a dividend of $0.31 per share.
+
+## Segments
+By revenue contribution in 2023, Cloud Platform accounted for 42%, Analytics Suite for 23% and Support Services for 36%. Cloud Platform was the largest segment.
+
+## Risks
+Management identifies customer concentration as the principal risk facing Brightwave Systems in 2023. A secondary risk is cybersecurity incidents. Mitigation plans are reviewed each quarter by the audit committee.
+
+## Outlook
+Brightwave Systems expects revenue growth of 3.7% in the following year. Management guidance assumes stable demand and no major change in the regulatory environment.
+
+## Workforce
+At the end of 2023, Brightwave Systems employed 9,980 people. Training spend and retention programmes continued across all business lines.

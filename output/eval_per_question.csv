@@ -1,0 +1,241 @@
+qid,config,filter,question,gold_chunk_id,top1,hit_at_1,hit_at_3,answer_has_gold_value,latency_ms
+Q001,baseline_no_filter,False,How much operating cash did Harborline Shipping generate in 2024?,harborline_shipping_2024::Cash Flow,harborline_shipping_2024::Profitability,False,True,False,1.84
+Q002,baseline_no_filter,False,Aurelia Holdings biggest segment 2024,aurelia_holdings_2024::Segments,aurelia_holdings_2024::Workforce,False,False,False,1.48
+Q003,baseline_no_filter,False,What revenue growth does Evergreen Foods expect for the following year after 2023?,evergreen_foods_2023::Outlook,evergreen_foods_2024::Outlook,False,True,False,1.41
+Q004,baseline_no_filter,False,Aurelia Holdings number of employees 2024,aurelia_holdings_2024::Workforce,aurelia_holdings_2024::Workforce,True,True,True,1.38
+Q005,baseline_no_filter,False,How much operating cash did Aurelia Holdings generate in 2024?,aurelia_holdings_2024::Cash Flow,aurelia_holdings_2024::Profitability,False,True,False,1.39
+Q006,baseline_no_filter,False,How many people did Granite Peak Retail employ at the end of 2024?,granite_peak_retail_2024::Workforce,granite_peak_retail_2024::Workforce,True,True,True,1.42
+Q007,baseline_no_filter,False,Harborline Shipping operating margin 2023,harborline_shipping_2023::Profitability,harborline_shipping_2023::Profitability,True,True,True,1.39
+Q008,baseline_no_filter,False,Harborline Shipping 2024 annual revenue figure,harborline_shipping_2024::Revenue,harborline_shipping_2024::Revenue,True,True,True,1.35
+Q009,baseline_no_filter,False,What was Cedarpoint Logistics's capex in 2023?,cedarpoint_logistics_2023::Cash Flow,cedarpoint_logistics_2023::Outlook,False,False,False,1.53
+Q010,baseline_no_filter,False,Harborline Shipping number of employees 2024,harborline_shipping_2024::Workforce,harborline_shipping_2024::Outlook,False,True,False,1.39
+Q011,baseline_no_filter,False,What was Harborline Shipping's capex in 2023?,harborline_shipping_2023::Cash Flow,harborline_shipping_2023::Outlook,False,False,False,1.46
+Q012,baseline_no_filter,False,State the 2023 operating margin for Brightwave Systems.,brightwave_systems_2023::Profitability,brightwave_systems_2023::Profitability,True,True,True,1.76
+Q013,baseline_no_filter,False,What operating margin did Cedarpoint Logistics report in 2024?,cedarpoint_logistics_2024::Profitability,cedarpoint_logistics_2024::Profitability,True,True,True,1.37
+Q014,baseline_no_filter,False,What revenue growth does Aurelia Holdings expect for the following year after 2024?,aurelia_holdings_2024::Outlook,aurelia_holdings_2024::Outlook,True,True,True,1.41
+Q015,baseline_no_filter,False,Harborline Shipping 2023 biggest risk factor,harborline_shipping_2023::Risks,harborline_shipping_2023::Risks,True,True,True,1.43
+Q016,baseline_no_filter,False,Which business line contributed the most revenue at Dunmore Energy in 2023?,dunmore_energy_2023::Segments,dunmore_energy_2023::Revenue,False,False,False,1.58
+Q017,baseline_no_filter,False,What was Fairhaven Pharma's capex in 2024?,fairhaven_pharma_2024::Cash Flow,fairhaven_pharma_2024::Revenue,False,False,False,1.53
+Q018,baseline_no_filter,False,What is the principal risk for Harborline Shipping in 2024?,harborline_shipping_2024::Risks,harborline_shipping_2024::Risks,True,True,True,1.56
+Q019,baseline_no_filter,False,What was cash flow from operations at Granite Peak Retail in 2024?,granite_peak_retail_2024::Cash Flow,granite_peak_retail_2024::Cash Flow,True,True,True,1.97
+Q020,baseline_no_filter,False,What was the headcount of Granite Peak Retail in 2023?,granite_peak_retail_2023::Workforce,granite_peak_retail_2023::Revenue,False,True,False,1.81
+Q021,baseline_no_filter,False,What was the total revenue of Evergreen Foods in 2023?,evergreen_foods_2023::Revenue,evergreen_foods_2023::Revenue,True,True,True,1.57
+Q022,baseline_no_filter,False,Brightwave Systems capital spending 2024,brightwave_systems_2024::Cash Flow,brightwave_systems_2024::Cash Flow,True,True,False,1.66
+Q023,baseline_no_filter,False,State the 2023 operating margin for Evergreen Foods.,evergreen_foods_2023::Profitability,evergreen_foods_2023::Profitability,True,True,True,1.59
+Q024,baseline_no_filter,False,How much capital expenditure did Evergreen Foods have in 2023?,evergreen_foods_2023::Cash Flow,evergreen_foods_2023::Cash Flow,True,True,False,1.62
+Q025,baseline_no_filter,False,Aurelia Holdings number of employees 2023,aurelia_holdings_2023::Workforce,aurelia_holdings_2023::Outlook,False,True,False,1.59
+Q026,baseline_no_filter,False,Which main risk does management of Evergreen Foods identify for 2023?,evergreen_foods_2023::Risks,evergreen_foods_2023::Risks,True,True,True,1.61
+Q027,baseline_no_filter,False,Aurelia Holdings net income for the year 2024,aurelia_holdings_2024::Profitability,aurelia_holdings_2024::Profitability,True,True,True,1.52
+Q028,baseline_no_filter,False,Cedarpoint Logistics 2024 outlook revenue growth expectation,cedarpoint_logistics_2024::Outlook,cedarpoint_logistics_2024::Outlook,True,True,True,1.6
+Q029,baseline_no_filter,False,How much operating cash did Evergreen Foods generate in 2024?,evergreen_foods_2024::Cash Flow,evergreen_foods_2024::Profitability,False,True,False,1.57
+Q030,baseline_no_filter,False,Granite Peak Retail capital spending 2024,granite_peak_retail_2024::Cash Flow,granite_peak_retail_2024::Outlook,False,False,False,1.53
+Q031,baseline_no_filter,False,Which was the largest segment of Granite Peak Retail in 2024?,granite_peak_retail_2024::Segments,granite_peak_retail_2024::Revenue,False,False,False,1.59
+Q032,baseline_no_filter,False,What was cash flow from operations at Dunmore Energy in 2024?,dunmore_energy_2024::Cash Flow,dunmore_energy_2024::Cash Flow,True,True,True,1.55
+Q033,baseline_no_filter,False,What was Harborline Shipping's net income in 2024?,harborline_shipping_2024::Profitability,harborline_shipping_2024::Profitability,True,True,True,1.58
+Q034,baseline_no_filter,False,Brightwave Systems biggest segment 2024,brightwave_systems_2024::Segments,brightwave_systems_2024::Outlook,False,False,False,1.6
+Q035,baseline_no_filter,False,What revenue growth does Brightwave Systems expect for the following year after 2023?,brightwave_systems_2023::Outlook,brightwave_systems_2023::Outlook,True,True,True,1.56
+Q036,baseline_no_filter,False,Evergreen Foods capital spending 2024,evergreen_foods_2024::Cash Flow,evergreen_foods_2024::Outlook,False,True,False,1.59
+Q037,baseline_no_filter,False,What was Fairhaven Pharma's net income in 2023?,fairhaven_pharma_2023::Profitability,fairhaven_pharma_2023::Profitability,True,True,True,1.49
+Q038,baseline_no_filter,False,How much operating cash did Granite Peak Retail generate in 2023?,granite_peak_retail_2023::Cash Flow,granite_peak_retail_2023::Profitability,False,True,False,1.59
+Q039,baseline_no_filter,False,Brightwave Systems 2024 operating cash flow,brightwave_systems_2024::Cash Flow,brightwave_systems_2024::Cash Flow,True,True,True,1.57
+Q040,baseline_no_filter,False,Granite Peak Retail operating margin 2023,granite_peak_retail_2023::Profitability,granite_peak_retail_2023::Profitability,True,True,True,1.58
+Q041,baseline_no_filter,False,How many people did Cedarpoint Logistics employ at the end of 2024?,cedarpoint_logistics_2024::Workforce,cedarpoint_logistics_2024::Workforce,True,True,True,1.9
+Q042,baseline_no_filter,False,Which main risk does management of Aurelia Holdings identify for 2024?,aurelia_holdings_2024::Risks,aurelia_holdings_2024::Risks,True,True,True,1.62
+Q043,baseline_no_filter,False,What was the total revenue of Granite Peak Retail in 2023?,granite_peak_retail_2023::Revenue,granite_peak_retail_2023::Revenue,True,True,True,1.58
+Q044,baseline_no_filter,False,What was Evergreen Foods's net income in 2024?,evergreen_foods_2024::Profitability,evergreen_foods_2024::Profitability,True,True,True,1.6
+Q045,baseline_no_filter,False,State the 2023 operating margin for Cedarpoint Logistics.,cedarpoint_logistics_2023::Profitability,cedarpoint_logistics_2023::Profitability,True,True,True,1.6
+Q046,baseline_no_filter,False,What was Dunmore Energy's capex in 2023?,dunmore_energy_2023::Cash Flow,dunmore_energy_2023::Workforce,False,False,False,1.63
+Q047,baseline_no_filter,False,What is the principal risk for Fairhaven Pharma in 2024?,fairhaven_pharma_2024::Risks,fairhaven_pharma_2024::Risks,True,True,True,1.51
+Q048,baseline_no_filter,False,Which business line contributed the most revenue at Fairhaven Pharma in 2023?,fairhaven_pharma_2023::Segments,fairhaven_pharma_2023::Revenue,False,False,False,1.59
+Q049,baseline_no_filter,False,What was the total revenue of Aurelia Holdings in 2024?,aurelia_holdings_2024::Revenue,aurelia_holdings_2024::Revenue,True,True,True,1.61
+Q050,baseline_no_filter,False,Aurelia Holdings net income for the year 2023,aurelia_holdings_2023::Profitability,aurelia_holdings_2023::Profitability,True,True,True,1.57
+Q051,baseline_no_filter,False,What revenue growth does Fairhaven Pharma expect for the following year after 2023?,fairhaven_pharma_2023::Outlook,fairhaven_pharma_2023::Outlook,True,True,True,1.83
+Q052,baseline_no_filter,False,Granite Peak Retail net income for the year 2024,granite_peak_retail_2024::Profitability,granite_peak_retail_2024::Profitability,True,True,True,1.66
+Q053,baseline_no_filter,False,What is the principal risk for Granite Peak Retail in 2024?,granite_peak_retail_2024::Risks,granite_peak_retail_2024::Risks,True,True,True,1.55
+Q054,baseline_no_filter,False,What was Harborline Shipping's capex in 2024?,harborline_shipping_2024::Cash Flow,harborline_shipping_2024::Outlook,False,False,False,1.78
+Q055,baseline_no_filter,False,Fairhaven Pharma number of employees 2023,fairhaven_pharma_2023::Workforce,fairhaven_pharma_2023::Outlook,False,True,False,2.09
+Q056,baseline_no_filter,False,What was the headcount of Dunmore Energy in 2024?,dunmore_energy_2024::Workforce,dunmore_energy_2024::Revenue,False,True,False,1.63
+Q057,baseline_no_filter,False,Brightwave Systems 2024 annual revenue figure,brightwave_systems_2024::Revenue,brightwave_systems_2024::Revenue,True,True,True,2.19
+Q058,baseline_no_filter,False,Dunmore Energy net income for the year 2024,dunmore_energy_2024::Profitability,dunmore_energy_2024::Profitability,True,True,True,1.63
+Q059,baseline_no_filter,False,How many people did Fairhaven Pharma employ at the end of 2024?,fairhaven_pharma_2024::Workforce,fairhaven_pharma_2024::Workforce,True,True,True,1.6
+Q060,baseline_no_filter,False,What was cash flow from operations at Fairhaven Pharma in 2024?,fairhaven_pharma_2024::Cash Flow,fairhaven_pharma_2024::Cash Flow,True,True,True,1.58
+Q061,baseline_no_filter,False,What revenue growth does Cedarpoint Logistics expect for the following year after 2023?,cedarpoint_logistics_2023::Outlook,cedarpoint_logistics_2023::Outlook,True,True,True,1.9
+Q062,baseline_no_filter,False,What revenue growth does Aurelia Holdings expect for the following year after 2023?,aurelia_holdings_2023::Outlook,aurelia_holdings_2023::Outlook,True,True,True,1.75
+Q063,baseline_no_filter,False,What is the growth guidance given by Harborline Shipping in its 2024 report?,harborline_shipping_2024::Outlook,harborline_shipping_2024::Outlook,True,True,True,1.61
+Q064,baseline_no_filter,False,How many people did Harborline Shipping employ at the end of 2023?,harborline_shipping_2023::Workforce,harborline_shipping_2023::Workforce,True,True,True,1.59
+Q065,baseline_no_filter,False,What was the total revenue of Cedarpoint Logistics in 2023?,cedarpoint_logistics_2023::Revenue,cedarpoint_logistics_2023::Revenue,True,True,True,1.61
+Q066,baseline_no_filter,False,Harborline Shipping biggest segment 2023,harborline_shipping_2023::Segments,harborline_shipping_2023::Outlook,False,False,False,1.65
+Q067,baseline_no_filter,False,State the 2023 operating margin for Dunmore Energy.,dunmore_energy_2023::Profitability,dunmore_energy_2023::Profitability,True,True,True,1.52
+Q068,baseline_no_filter,False,Which business line contributed the most revenue at Dunmore Energy in 2024?,dunmore_energy_2024::Segments,dunmore_energy_2024::Revenue,False,False,False,1.76
+Q069,baseline_no_filter,False,Fairhaven Pharma 2024 annual revenue figure,fairhaven_pharma_2024::Revenue,fairhaven_pharma_2024::Revenue,True,True,True,1.85
+Q070,baseline_no_filter,False,Dunmore Energy capital spending 2024,dunmore_energy_2024::Cash Flow,dunmore_energy_2024::Outlook,False,True,False,1.86
+Q071,baseline_no_filter,False,How much capital expenditure did Fairhaven Pharma have in 2023?,fairhaven_pharma_2023::Cash Flow,fairhaven_pharma_2023::Cash Flow,True,True,False,1.64
+Q072,baseline_no_filter,False,Which main risk does management of Dunmore Energy identify for 2024?,dunmore_energy_2024::Risks,dunmore_energy_2024::Risks,True,True,True,1.6
+Q073,baseline_no_filter,False,What was cash flow from operations at Evergreen Foods in 2023?,evergreen_foods_2023::Cash Flow,evergreen_foods_2023::Cash Flow,True,True,True,1.64
+Q074,baseline_no_filter,False,Aurelia Holdings capital spending 2024,aurelia_holdings_2024::Cash Flow,aurelia_holdings_2024::Workforce,False,True,False,1.65
+Q075,baseline_no_filter,False,What was cash flow from operations at Harborline Shipping in 2023?,harborline_shipping_2023::Cash Flow,harborline_shipping_2023::Cash Flow,True,True,True,1.59
+Q076,baseline_no_filter,False,State the 2024 operating margin for Fairhaven Pharma.,fairhaven_pharma_2024::Profitability,fairhaven_pharma_2024::Profitability,True,True,True,1.66
+Q077,baseline_no_filter,False,What revenue growth does Harborline Shipping expect for the following year after 2023?,harborline_shipping_2023::Outlook,harborline_shipping_2023::Outlook,True,True,True,1.66
+Q078,baseline_no_filter,False,What is the growth guidance given by Fairhaven Pharma in its 2024 report?,fairhaven_pharma_2024::Outlook,fairhaven_pharma_2024::Outlook,True,True,True,1.54
+Q079,baseline_no_filter,False,What was Brightwave Systems's net income in 2023?,brightwave_systems_2023::Profitability,brightwave_systems_2023::Profitability,True,True,True,1.59
+Q080,baseline_no_filter,False,What is the principal risk for Brightwave Systems in 2024?,brightwave_systems_2024::Risks,brightwave_systems_2024::Risks,True,True,True,1.57
+Q001,metadata_filter,True,How much operating cash did Harborline Shipping generate in 2024?,harborline_shipping_2024::Cash Flow,harborline_shipping_2024::Profitability,False,True,False,2.28
+Q002,metadata_filter,True,Aurelia Holdings biggest segment 2024,aurelia_holdings_2024::Segments,aurelia_holdings_2024::Workforce,False,False,False,1.93
+Q003,metadata_filter,True,What revenue growth does Evergreen Foods expect for the following year after 2023?,evergreen_foods_2023::Outlook,evergreen_foods_2023::Outlook,True,True,True,1.95
+Q004,metadata_filter,True,Aurelia Holdings number of employees 2024,aurelia_holdings_2024::Workforce,aurelia_holdings_2024::Workforce,True,True,True,1.93
+Q005,metadata_filter,True,How much operating cash did Aurelia Holdings generate in 2024?,aurelia_holdings_2024::Cash Flow,aurelia_holdings_2024::Profitability,False,True,False,1.92
+Q006,metadata_filter,True,How many people did Granite Peak Retail employ at the end of 2024?,granite_peak_retail_2024::Workforce,granite_peak_retail_2024::Workforce,True,True,True,1.89
+Q007,metadata_filter,True,Harborline Shipping operating margin 2023,harborline_shipping_2023::Profitability,harborline_shipping_2023::Profitability,True,True,True,1.91
+Q008,metadata_filter,True,Harborline Shipping 2024 annual revenue figure,harborline_shipping_2024::Revenue,harborline_shipping_2024::Revenue,True,True,True,1.86
+Q009,metadata_filter,True,What was Cedarpoint Logistics's capex in 2023?,cedarpoint_logistics_2023::Cash Flow,cedarpoint_logistics_2023::Outlook,False,False,False,1.9
+Q010,metadata_filter,True,Harborline Shipping number of employees 2024,harborline_shipping_2024::Workforce,harborline_shipping_2024::Outlook,False,True,False,1.88
+Q011,metadata_filter,True,What was Harborline Shipping's capex in 2023?,harborline_shipping_2023::Cash Flow,harborline_shipping_2023::Outlook,False,False,False,1.89
+Q012,metadata_filter,True,State the 2023 operating margin for Brightwave Systems.,brightwave_systems_2023::Profitability,brightwave_systems_2023::Profitability,True,True,True,1.86
+Q013,metadata_filter,True,What operating margin did Cedarpoint Logistics report in 2024?,cedarpoint_logistics_2024::Profitability,cedarpoint_logistics_2024::Profitability,True,True,True,1.9
+Q014,metadata_filter,True,What revenue growth does Aurelia Holdings expect for the following year after 2024?,aurelia_holdings_2024::Outlook,aurelia_holdings_2024::Outlook,True,True,True,1.9
+Q015,metadata_filter,True,Harborline Shipping 2023 biggest risk factor,harborline_shipping_2023::Risks,harborline_shipping_2023::Risks,True,True,True,1.88
+Q016,metadata_filter,True,Which business line contributed the most revenue at Dunmore Energy in 2023?,dunmore_energy_2023::Segments,dunmore_energy_2023::Revenue,False,False,False,1.96
+Q017,metadata_filter,True,What was Fairhaven Pharma's capex in 2024?,fairhaven_pharma_2024::Cash Flow,fairhaven_pharma_2024::Revenue,False,False,False,1.9
+Q018,metadata_filter,True,What is the principal risk for Harborline Shipping in 2024?,harborline_shipping_2024::Risks,harborline_shipping_2024::Risks,True,True,True,2.01
+Q019,metadata_filter,True,What was cash flow from operations at Granite Peak Retail in 2024?,granite_peak_retail_2024::Cash Flow,granite_peak_retail_2024::Cash Flow,True,True,True,2.01
+Q020,metadata_filter,True,What was the headcount of Granite Peak Retail in 2023?,granite_peak_retail_2023::Workforce,granite_peak_retail_2023::Revenue,False,True,False,1.88
+Q021,metadata_filter,True,What was the total revenue of Evergreen Foods in 2023?,evergreen_foods_2023::Revenue,evergreen_foods_2023::Revenue,True,True,True,1.88
+Q022,metadata_filter,True,Brightwave Systems capital spending 2024,brightwave_systems_2024::Cash Flow,brightwave_systems_2024::Cash Flow,True,True,False,1.85
+Q023,metadata_filter,True,State the 2023 operating margin for Evergreen Foods.,evergreen_foods_2023::Profitability,evergreen_foods_2023::Profitability,True,True,True,1.82
+Q024,metadata_filter,True,How much capital expenditure did Evergreen Foods have in 2023?,evergreen_foods_2023::Cash Flow,evergreen_foods_2023::Cash Flow,True,True,False,2.03
+Q025,metadata_filter,True,Aurelia Holdings number of employees 2023,aurelia_holdings_2023::Workforce,aurelia_holdings_2023::Outlook,False,True,False,1.88
+Q026,metadata_filter,True,Which main risk does management of Evergreen Foods identify for 2023?,evergreen_foods_2023::Risks,evergreen_foods_2023::Risks,True,True,True,2.18
+Q027,metadata_filter,True,Aurelia Holdings net income for the year 2024,aurelia_holdings_2024::Profitability,aurelia_holdings_2024::Profitability,True,True,True,1.88
+Q028,metadata_filter,True,Cedarpoint Logistics 2024 outlook revenue growth expectation,cedarpoint_logistics_2024::Outlook,cedarpoint_logistics_2024::Outlook,True,True,True,1.89
+Q029,metadata_filter,True,How much operating cash did Evergreen Foods generate in 2024?,evergreen_foods_2024::Cash Flow,evergreen_foods_2024::Profitability,False,True,False,1.88
+Q030,metadata_filter,True,Granite Peak Retail capital spending 2024,granite_peak_retail_2024::Cash Flow,granite_peak_retail_2024::Outlook,False,False,False,1.84
+Q031,metadata_filter,True,Which was the largest segment of Granite Peak Retail in 2024?,granite_peak_retail_2024::Segments,granite_peak_retail_2024::Revenue,False,False,False,1.93
+Q032,metadata_filter,True,What was cash flow from operations at Dunmore Energy in 2024?,dunmore_energy_2024::Cash Flow,dunmore_energy_2024::Cash Flow,True,True,True,1.89
+Q033,metadata_filter,True,What was Harborline Shipping's net income in 2024?,harborline_shipping_2024::Profitability,harborline_shipping_2024::Profitability,True,True,True,1.92
+Q034,metadata_filter,True,Brightwave Systems biggest segment 2024,brightwave_systems_2024::Segments,brightwave_systems_2024::Outlook,False,False,False,1.9
+Q035,metadata_filter,True,What revenue growth does Brightwave Systems expect for the following year after 2023?,brightwave_systems_2023::Outlook,brightwave_systems_2023::Outlook,True,True,True,1.93
+Q036,metadata_filter,True,Evergreen Foods capital spending 2024,evergreen_foods_2024::Cash Flow,evergreen_foods_2024::Outlook,False,True,False,1.89
+Q037,metadata_filter,True,What was Fairhaven Pharma's net income in 2023?,fairhaven_pharma_2023::Profitability,fairhaven_pharma_2023::Profitability,True,True,True,2.04
+Q038,metadata_filter,True,How much operating cash did Granite Peak Retail generate in 2023?,granite_peak_retail_2023::Cash Flow,granite_peak_retail_2023::Profitability,False,True,False,2.47
+Q039,metadata_filter,True,Brightwave Systems 2024 operating cash flow,brightwave_systems_2024::Cash Flow,brightwave_systems_2024::Cash Flow,True,True,True,2.16
+Q040,metadata_filter,True,Granite Peak Retail operating margin 2023,granite_peak_retail_2023::Profitability,granite_peak_retail_2023::Profitability,True,True,True,2.19
+Q041,metadata_filter,True,How many people did Cedarpoint Logistics employ at the end of 2024?,cedarpoint_logistics_2024::Workforce,cedarpoint_logistics_2024::Workforce,True,True,True,1.88
+Q042,metadata_filter,True,Which main risk does management of Aurelia Holdings identify for 2024?,aurelia_holdings_2024::Risks,aurelia_holdings_2024::Risks,True,True,True,1.91
+Q043,metadata_filter,True,What was the total revenue of Granite Peak Retail in 2023?,granite_peak_retail_2023::Revenue,granite_peak_retail_2023::Revenue,True,True,True,1.93
+Q044,metadata_filter,True,What was Evergreen Foods's net income in 2024?,evergreen_foods_2024::Profitability,evergreen_foods_2024::Profitability,True,True,True,1.88
+Q045,metadata_filter,True,State the 2023 operating margin for Cedarpoint Logistics.,cedarpoint_logistics_2023::Profitability,cedarpoint_logistics_2023::Profitability,True,True,True,1.92
+Q046,metadata_filter,True,What was Dunmore Energy's capex in 2023?,dunmore_energy_2023::Cash Flow,dunmore_energy_2023::Workforce,False,False,False,1.87
+Q047,metadata_filter,True,What is the principal risk for Fairhaven Pharma in 2024?,fairhaven_pharma_2024::Risks,fairhaven_pharma_2024::Risks,True,True,True,1.91
+Q048,metadata_filter,True,Which business line contributed the most revenue at Fairhaven Pharma in 2023?,fairhaven_pharma_2023::Segments,fairhaven_pharma_2023::Revenue,False,False,False,1.96
+Q049,metadata_filter,True,What was the total revenue of Aurelia Holdings in 2024?,aurelia_holdings_2024::Revenue,aurelia_holdings_2024::Revenue,True,True,True,1.95
+Q050,metadata_filter,True,Aurelia Holdings net income for the year 2023,aurelia_holdings_2023::Profitability,aurelia_holdings_2023::Profitability,True,True,True,1.87
+Q051,metadata_filter,True,What revenue growth does Fairhaven Pharma expect for the following year after 2023?,fairhaven_pharma_2023::Outlook,fairhaven_pharma_2023::Outlook,True,True,True,1.93
+Q052,metadata_filter,True,Granite Peak Retail net income for the year 2024,granite_peak_retail_2024::Profitability,granite_peak_retail_2024::Profitability,True,True,True,1.94
+Q053,metadata_filter,True,What is the principal risk for Granite Peak Retail in 2024?,granite_peak_retail_2024::Risks,granite_peak_retail_2024::Risks,True,True,True,1.95
+Q054,metadata_filter,True,What was Harborline Shipping's capex in 2024?,harborline_shipping_2024::Cash Flow,harborline_shipping_2024::Outlook,False,False,False,2.13
+Q055,metadata_filter,True,Fairhaven Pharma number of employees 2023,fairhaven_pharma_2023::Workforce,fairhaven_pharma_2023::Outlook,False,True,False,1.92
+Q056,metadata_filter,True,What was the headcount of Dunmore Energy in 2024?,dunmore_energy_2024::Workforce,dunmore_energy_2024::Revenue,False,True,False,2.12
+Q057,metadata_filter,True,Brightwave Systems 2024 annual revenue figure,brightwave_systems_2024::Revenue,brightwave_systems_2024::Revenue,True,True,True,1.93
+Q058,metadata_filter,True,Dunmore Energy net income for the year 2024,dunmore_energy_2024::Profitability,dunmore_energy_2024::Profitability,True,True,True,1.88
+Q059,metadata_filter,True,How many people did Fairhaven Pharma employ at the end of 2024?,fairhaven_pharma_2024::Workforce,fairhaven_pharma_2024::Workforce,True,True,True,1.96
+Q060,metadata_filter,True,What was cash flow from operations at Fairhaven Pharma in 2024?,fairhaven_pharma_2024::Cash Flow,fairhaven_pharma_2024::Cash Flow,True,True,True,1.95
+Q061,metadata_filter,True,What revenue growth does Cedarpoint Logistics expect for the following year after 2023?,cedarpoint_logistics_2023::Outlook,cedarpoint_logistics_2023::Outlook,True,True,True,1.91
+Q062,metadata_filter,True,What revenue growth does Aurelia Holdings expect for the following year after 2023?,aurelia_holdings_2023::Outlook,aurelia_holdings_2023::Outlook,True,True,True,1.98
+Q063,metadata_filter,True,What is the growth guidance given by Harborline Shipping in its 2024 report?,harborline_shipping_2024::Outlook,harborline_shipping_2024::Outlook,True,True,True,2.02
+Q064,metadata_filter,True,How many people did Harborline Shipping employ at the end of 2023?,harborline_shipping_2023::Workforce,harborline_shipping_2023::Workforce,True,True,True,1.89
+Q065,metadata_filter,True,What was the total revenue of Cedarpoint Logistics in 2023?,cedarpoint_logistics_2023::Revenue,cedarpoint_logistics_2023::Revenue,True,True,True,1.9
+Q066,metadata_filter,True,Harborline Shipping biggest segment 2023,harborline_shipping_2023::Segments,harborline_shipping_2023::Outlook,False,False,False,1.86
+Q067,metadata_filter,True,State the 2023 operating margin for Dunmore Energy.,dunmore_energy_2023::Profitability,dunmore_energy_2023::Profitability,True,True,True,1.9
+Q068,metadata_filter,True,Which business line contributed the most revenue at Dunmore Energy in 2024?,dunmore_energy_2024::Segments,dunmore_energy_2024::Revenue,False,False,False,1.88
+Q069,metadata_filter,True,Fairhaven Pharma 2024 annual revenue figure,fairhaven_pharma_2024::Revenue,fairhaven_pharma_2024::Revenue,True,True,True,1.92
+Q070,metadata_filter,True,Dunmore Energy capital spending 2024,dunmore_energy_2024::Cash Flow,dunmore_energy_2024::Outlook,False,True,False,1.86
+Q071,metadata_filter,True,How much capital expenditure did Fairhaven Pharma have in 2023?,fairhaven_pharma_2023::Cash Flow,fairhaven_pharma_2023::Cash Flow,True,True,False,1.87
+Q072,metadata_filter,True,Which main risk does management of Dunmore Energy identify for 2024?,dunmore_energy_2024::Risks,dunmore_energy_2024::Risks,True,True,True,2.7
+Q073,metadata_filter,True,What was cash flow from operations at Evergreen Foods in 2023?,evergreen_foods_2023::Cash Flow,evergreen_foods_2023::Cash Flow,True,True,True,3.03
+Q074,metadata_filter,True,Aurelia Holdings capital spending 2024,aurelia_holdings_2024::Cash Flow,aurelia_holdings_2024::Workforce,False,True,False,1.85
+Q075,metadata_filter,True,What was cash flow from operations at Harborline Shipping in 2023?,harborline_shipping_2023::Cash Flow,harborline_shipping_2023::Cash Flow,True,True,True,1.88
+Q076,metadata_filter,True,State the 2024 operating margin for Fairhaven Pharma.,fairhaven_pharma_2024::Profitability,fairhaven_pharma_2024::Profitability,True,True,True,1.94
+Q077,metadata_filter,True,What revenue growth does Harborline Shipping expect for the following year after 2023?,harborline_shipping_2023::Outlook,harborline_shipping_2023::Outlook,True,True,True,1.97
+Q078,metadata_filter,True,What is the growth guidance given by Fairhaven Pharma in its 2024 report?,fairhaven_pharma_2024::Outlook,fairhaven_pharma_2024::Outlook,True,True,True,1.93
+Q079,metadata_filter,True,What was Brightwave Systems's net income in 2023?,brightwave_systems_2023::Profitability,brightwave_systems_2023::Profitability,True,True,True,1.86
+Q080,metadata_filter,True,What is the principal risk for Brightwave Systems in 2024?,brightwave_systems_2024::Risks,brightwave_systems_2024::Risks,True,True,True,1.84
+Q001,metadata_filter_plus_query_expansion,True,How much operating cash did Harborline Shipping generate in 2024?,harborline_shipping_2024::Cash Flow,harborline_shipping_2024::Cash Flow,True,True,True,1.88
+Q002,metadata_filter_plus_query_expansion,True,Aurelia Holdings biggest segment 2024,aurelia_holdings_2024::Segments,aurelia_holdings_2024::Workforce,False,False,False,1.83
+Q003,metadata_filter_plus_query_expansion,True,What revenue growth does Evergreen Foods expect for the following year after 2023?,evergreen_foods_2023::Outlook,evergreen_foods_2023::Outlook,True,True,True,1.91
+Q004,metadata_filter_plus_query_expansion,True,Aurelia Holdings number of employees 2024,aurelia_holdings_2024::Workforce,aurelia_holdings_2024::Workforce,True,True,True,1.87
+Q005,metadata_filter_plus_query_expansion,True,How much operating cash did Aurelia Holdings generate in 2024?,aurelia_holdings_2024::Cash Flow,aurelia_holdings_2024::Cash Flow,True,True,True,1.89
+Q006,metadata_filter_plus_query_expansion,True,How many people did Granite Peak Retail employ at the end of 2024?,granite_peak_retail_2024::Workforce,granite_peak_retail_2024::Workforce,True,True,True,1.85
+Q007,metadata_filter_plus_query_expansion,True,Harborline Shipping operating margin 2023,harborline_shipping_2023::Profitability,harborline_shipping_2023::Profitability,True,True,True,1.88
+Q008,metadata_filter_plus_query_expansion,True,Harborline Shipping 2024 annual revenue figure,harborline_shipping_2024::Revenue,harborline_shipping_2024::Revenue,True,True,True,1.87
+Q009,metadata_filter_plus_query_expansion,True,What was Cedarpoint Logistics's capex in 2023?,cedarpoint_logistics_2023::Cash Flow,cedarpoint_logistics_2023::Cash Flow,True,True,False,1.82
+Q010,metadata_filter_plus_query_expansion,True,Harborline Shipping number of employees 2024,harborline_shipping_2024::Workforce,harborline_shipping_2024::Workforce,True,True,True,1.84
+Q011,metadata_filter_plus_query_expansion,True,What was Harborline Shipping's capex in 2023?,harborline_shipping_2023::Cash Flow,harborline_shipping_2023::Cash Flow,True,True,False,1.78
+Q012,metadata_filter_plus_query_expansion,True,State the 2023 operating margin for Brightwave Systems.,brightwave_systems_2023::Profitability,brightwave_systems_2023::Profitability,True,True,True,1.83
+Q013,metadata_filter_plus_query_expansion,True,What operating margin did Cedarpoint Logistics report in 2024?,cedarpoint_logistics_2024::Profitability,cedarpoint_logistics_2024::Profitability,True,True,True,1.86
+Q014,metadata_filter_plus_query_expansion,True,What revenue growth does Aurelia Holdings expect for the following year after 2024?,aurelia_holdings_2024::Outlook,aurelia_holdings_2024::Outlook,True,True,True,1.88
+Q015,metadata_filter_plus_query_expansion,True,Harborline Shipping 2023 biggest risk factor,harborline_shipping_2023::Risks,harborline_shipping_2023::Risks,True,True,True,1.84
+Q016,metadata_filter_plus_query_expansion,True,Which business line contributed the most revenue at Dunmore Energy in 2023?,dunmore_energy_2023::Segments,dunmore_energy_2023::Revenue,False,False,False,1.93
+Q017,metadata_filter_plus_query_expansion,True,What was Fairhaven Pharma's capex in 2024?,fairhaven_pharma_2024::Cash Flow,fairhaven_pharma_2024::Cash Flow,True,True,False,1.89
+Q018,metadata_filter_plus_query_expansion,True,What is the principal risk for Harborline Shipping in 2024?,harborline_shipping_2024::Risks,harborline_shipping_2024::Risks,True,True,True,1.87
+Q019,metadata_filter_plus_query_expansion,True,What was cash flow from operations at Granite Peak Retail in 2024?,granite_peak_retail_2024::Cash Flow,granite_peak_retail_2024::Cash Flow,True,True,True,2.07
+Q020,metadata_filter_plus_query_expansion,True,What was the headcount of Granite Peak Retail in 2023?,granite_peak_retail_2023::Workforce,granite_peak_retail_2023::Workforce,True,True,True,1.91
+Q021,metadata_filter_plus_query_expansion,True,What was the total revenue of Evergreen Foods in 2023?,evergreen_foods_2023::Revenue,evergreen_foods_2023::Revenue,True,True,True,1.85
+Q022,metadata_filter_plus_query_expansion,True,Brightwave Systems capital spending 2024,brightwave_systems_2024::Cash Flow,brightwave_systems_2024::Cash Flow,True,True,False,2.05
+Q023,metadata_filter_plus_query_expansion,True,State the 2023 operating margin for Evergreen Foods.,evergreen_foods_2023::Profitability,evergreen_foods_2023::Profitability,True,True,True,1.94
+Q024,metadata_filter_plus_query_expansion,True,How much capital expenditure did Evergreen Foods have in 2023?,evergreen_foods_2023::Cash Flow,evergreen_foods_2023::Cash Flow,True,True,False,1.89
+Q025,metadata_filter_plus_query_expansion,True,Aurelia Holdings number of employees 2023,aurelia_holdings_2023::Workforce,aurelia_holdings_2023::Workforce,True,True,True,1.84
+Q026,metadata_filter_plus_query_expansion,True,Which main risk does management of Evergreen Foods identify for 2023?,evergreen_foods_2023::Risks,evergreen_foods_2023::Risks,True,True,True,2.34
+Q027,metadata_filter_plus_query_expansion,True,Aurelia Holdings net income for the year 2024,aurelia_holdings_2024::Profitability,aurelia_holdings_2024::Profitability,True,True,True,1.85
+Q028,metadata_filter_plus_query_expansion,True,Cedarpoint Logistics 2024 outlook revenue growth expectation,cedarpoint_logistics_2024::Outlook,cedarpoint_logistics_2024::Outlook,True,True,True,1.92
+Q029,metadata_filter_plus_query_expansion,True,How much operating cash did Evergreen Foods generate in 2024?,evergreen_foods_2024::Cash Flow,evergreen_foods_2024::Cash Flow,True,True,True,2.15
+Q030,metadata_filter_plus_query_expansion,True,Granite Peak Retail capital spending 2024,granite_peak_retail_2024::Cash Flow,granite_peak_retail_2024::Cash Flow,True,True,False,1.88
+Q031,metadata_filter_plus_query_expansion,True,Which was the largest segment of Granite Peak Retail in 2024?,granite_peak_retail_2024::Segments,granite_peak_retail_2024::Revenue,False,False,False,2.05
+Q032,metadata_filter_plus_query_expansion,True,What was cash flow from operations at Dunmore Energy in 2024?,dunmore_energy_2024::Cash Flow,dunmore_energy_2024::Cash Flow,True,True,True,1.91
+Q033,metadata_filter_plus_query_expansion,True,What was Harborline Shipping's net income in 2024?,harborline_shipping_2024::Profitability,harborline_shipping_2024::Profitability,True,True,True,1.85
+Q034,metadata_filter_plus_query_expansion,True,Brightwave Systems biggest segment 2024,brightwave_systems_2024::Segments,brightwave_systems_2024::Outlook,False,False,False,1.9
+Q035,metadata_filter_plus_query_expansion,True,What revenue growth does Brightwave Systems expect for the following year after 2023?,brightwave_systems_2023::Outlook,brightwave_systems_2023::Outlook,True,True,True,1.86
+Q036,metadata_filter_plus_query_expansion,True,Evergreen Foods capital spending 2024,evergreen_foods_2024::Cash Flow,evergreen_foods_2024::Cash Flow,True,True,False,1.87
+Q037,metadata_filter_plus_query_expansion,True,What was Fairhaven Pharma's net income in 2023?,fairhaven_pharma_2023::Profitability,fairhaven_pharma_2023::Profitability,True,True,True,1.85
+Q038,metadata_filter_plus_query_expansion,True,How much operating cash did Granite Peak Retail generate in 2023?,granite_peak_retail_2023::Cash Flow,granite_peak_retail_2023::Cash Flow,True,True,True,1.88
+Q039,metadata_filter_plus_query_expansion,True,Brightwave Systems 2024 operating cash flow,brightwave_systems_2024::Cash Flow,brightwave_systems_2024::Cash Flow,True,True,True,1.84
+Q040,metadata_filter_plus_query_expansion,True,Granite Peak Retail operating margin 2023,granite_peak_retail_2023::Profitability,granite_peak_retail_2023::Profitability,True,True,True,1.88
+Q041,metadata_filter_plus_query_expansion,True,How many people did Cedarpoint Logistics employ at the end of 2024?,cedarpoint_logistics_2024::Workforce,cedarpoint_logistics_2024::Workforce,True,True,True,1.85
+Q042,metadata_filter_plus_query_expansion,True,Which main risk does management of Aurelia Holdings identify for 2024?,aurelia_holdings_2024::Risks,aurelia_holdings_2024::Risks,True,True,True,2.03
+Q043,metadata_filter_plus_query_expansion,True,What was the total revenue of Granite Peak Retail in 2023?,granite_peak_retail_2023::Revenue,granite_peak_retail_2023::Revenue,True,True,True,1.9
+Q044,metadata_filter_plus_query_expansion,True,What was Evergreen Foods's net income in 2024?,evergreen_foods_2024::Profitability,evergreen_foods_2024::Profitability,True,True,True,1.91
+Q045,metadata_filter_plus_query_expansion,True,State the 2023 operating margin for Cedarpoint Logistics.,cedarpoint_logistics_2023::Profitability,cedarpoint_logistics_2023::Profitability,True,True,True,1.79
+Q046,metadata_filter_plus_query_expansion,True,What was Dunmore Energy's capex in 2023?,dunmore_energy_2023::Cash Flow,dunmore_energy_2023::Cash Flow,True,True,False,1.81
+Q047,metadata_filter_plus_query_expansion,True,What is the principal risk for Fairhaven Pharma in 2024?,fairhaven_pharma_2024::Risks,fairhaven_pharma_2024::Risks,True,True,True,1.84
+Q048,metadata_filter_plus_query_expansion,True,Which business line contributed the most revenue at Fairhaven Pharma in 2023?,fairhaven_pharma_2023::Segments,fairhaven_pharma_2023::Revenue,False,False,False,1.95
+Q049,metadata_filter_plus_query_expansion,True,What was the total revenue of Aurelia Holdings in 2024?,aurelia_holdings_2024::Revenue,aurelia_holdings_2024::Revenue,True,True,True,1.82
+Q050,metadata_filter_plus_query_expansion,True,Aurelia Holdings net income for the year 2023,aurelia_holdings_2023::Profitability,aurelia_holdings_2023::Profitability,True,True,True,1.88
+Q051,metadata_filter_plus_query_expansion,True,What revenue growth does Fairhaven Pharma expect for the following year after 2023?,fairhaven_pharma_2023::Outlook,fairhaven_pharma_2023::Outlook,True,True,True,1.85
+Q052,metadata_filter_plus_query_expansion,True,Granite Peak Retail net income for the year 2024,granite_peak_retail_2024::Profitability,granite_peak_retail_2024::Profitability,True,True,True,1.87
+Q053,metadata_filter_plus_query_expansion,True,What is the principal risk for Granite Peak Retail in 2024?,granite_peak_retail_2024::Risks,granite_peak_retail_2024::Risks,True,True,True,1.83
+Q054,metadata_filter_plus_query_expansion,True,What was Harborline Shipping's capex in 2024?,harborline_shipping_2024::Cash Flow,harborline_shipping_2024::Cash Flow,True,True,False,1.83
+Q055,metadata_filter_plus_query_expansion,True,Fairhaven Pharma number of employees 2023,fairhaven_pharma_2023::Workforce,fairhaven_pharma_2023::Workforce,True,True,True,1.85
+Q056,metadata_filter_plus_query_expansion,True,What was the headcount of Dunmore Energy in 2024?,dunmore_energy_2024::Workforce,dunmore_energy_2024::Workforce,True,True,True,1.78
+Q057,metadata_filter_plus_query_expansion,True,Brightwave Systems 2024 annual revenue figure,brightwave_systems_2024::Revenue,brightwave_systems_2024::Revenue,True,True,True,1.89
+Q058,metadata_filter_plus_query_expansion,True,Dunmore Energy net income for the year 2024,dunmore_energy_2024::Profitability,dunmore_energy_2024::Profitability,True,True,True,1.82
+Q059,metadata_filter_plus_query_expansion,True,How many people did Fairhaven Pharma employ at the end of 2024?,fairhaven_pharma_2024::Workforce,fairhaven_pharma_2024::Workforce,True,True,True,1.94
+Q060,metadata_filter_plus_query_expansion,True,What was cash flow from operations at Fairhaven Pharma in 2024?,fairhaven_pharma_2024::Cash Flow,fairhaven_pharma_2024::Cash Flow,True,True,True,1.92
+Q061,metadata_filter_plus_query_expansion,True,What revenue growth does Cedarpoint Logistics expect for the following year after 2023?,cedarpoint_logistics_2023::Outlook,cedarpoint_logistics_2023::Outlook,True,True,True,1.89
+Q062,metadata_filter_plus_query_expansion,True,What revenue growth does Aurelia Holdings expect for the following year after 2023?,aurelia_holdings_2023::Outlook,aurelia_holdings_2023::Outlook,True,True,True,1.85
+Q063,metadata_filter_plus_query_expansion,True,What is the growth guidance given by Harborline Shipping in its 2024 report?,harborline_shipping_2024::Outlook,harborline_shipping_2024::Outlook,True,True,True,1.88
+Q064,metadata_filter_plus_query_expansion,True,How many people did Harborline Shipping employ at the end of 2023?,harborline_shipping_2023::Workforce,harborline_shipping_2023::Workforce,True,True,True,1.88
+Q065,metadata_filter_plus_query_expansion,True,What was the total revenue of Cedarpoint Logistics in 2023?,cedarpoint_logistics_2023::Revenue,cedarpoint_logistics_2023::Revenue,True,True,True,2.02
+Q066,metadata_filter_plus_query_expansion,True,Harborline Shipping biggest segment 2023,harborline_shipping_2023::Segments,harborline_shipping_2023::Outlook,False,False,False,1.9
+Q067,metadata_filter_plus_query_expansion,True,State the 2023 operating margin for Dunmore Energy.,dunmore_energy_2023::Profitability,dunmore_energy_2023::Profitability,True,True,True,1.89
+Q068,metadata_filter_plus_query_expansion,True,Which business line contributed the most revenue at Dunmore Energy in 2024?,dunmore_energy_2024::Segments,dunmore_energy_2024::Revenue,False,False,False,1.97
+Q069,metadata_filter_plus_query_expansion,True,Fairhaven Pharma 2024 annual revenue figure,fairhaven_pharma_2024::Revenue,fairhaven_pharma_2024::Revenue,True,True,True,2.11
+Q070,metadata_filter_plus_query_expansion,True,Dunmore Energy capital spending 2024,dunmore_energy_2024::Cash Flow,dunmore_energy_2024::Cash Flow,True,True,False,1.93
+Q071,metadata_filter_plus_query_expansion,True,How much capital expenditure did Fairhaven Pharma have in 2023?,fairhaven_pharma_2023::Cash Flow,fairhaven_pharma_2023::Cash Flow,True,True,False,1.88
+Q072,metadata_filter_plus_query_expansion,True,Which main risk does management of Dunmore Energy identify for 2024?,dunmore_energy_2024::Risks,dunmore_energy_2024::Risks,True,True,True,1.84
+Q073,metadata_filter_plus_query_expansion,True,What was cash flow from operations at Evergreen Foods in 2023?,evergreen_foods_2023::Cash Flow,evergreen_foods_2023::Cash Flow,True,True,True,2.46
+Q074,metadata_filter_plus_query_expansion,True,Aurelia Holdings capital spending 2024,aurelia_holdings_2024::Cash Flow,aurelia_holdings_2024::Cash Flow,True,True,False,1.88
+Q075,metadata_filter_plus_query_expansion,True,What was cash flow from operations at Harborline Shipping in 2023?,harborline_shipping_2023::Cash Flow,harborline_shipping_2023::Cash Flow,True,True,True,1.88
+Q076,metadata_filter_plus_query_expansion,True,State the 2024 operating margin for Fairhaven Pharma.,fairhaven_pharma_2024::Profitability,fairhaven_pharma_2024::Profitability,True,True,True,1.84
+Q077,metadata_filter_plus_query_expansion,True,What revenue growth does Harborline Shipping expect for the following year after 2023?,harborline_shipping_2023::Outlook,harborline_shipping_2023::Outlook,True,True,True,1.89
+Q078,metadata_filter_plus_query_expansion,True,What is the growth guidance given by Fairhaven Pharma in its 2024 report?,fairhaven_pharma_2024::Outlook,fairhaven_pharma_2024::Outlook,True,True,True,1.83
+Q079,metadata_filter_plus_query_expansion,True,What was Brightwave Systems's net income in 2023?,brightwave_systems_2023::Profitability,brightwave_systems_2023::Profitability,True,True,True,1.87
+Q080,metadata_filter_plus_query_expansion,True,What is the principal risk for Brightwave Systems in 2024?,brightwave_systems_2024::Risks,brightwave_systems_2024::Risks,True,True,True,1.88

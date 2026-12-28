@@ -1,0 +1,25 @@
+# Brightwave Systems - Annual Report 2024
+
+## Overview
+Brightwave Systems is a enterprise software vendor. This report covers the financial year 2024. The company operates three business lines: Cloud Platform, Analytics Suite and Support Services.
+
+## Revenue
+Total revenue for Brightwave Systems in 2024 was $2,026.5 million. Revenue changed by 6.7% compared with the prior year, driven by pricing and volume in the core business lines.
+
+## Profitability
+In 2024, Brightwave Systems reported an operating margin of 23.7% and net income of $379.9 million. Operating income reached $480.3 million for the year.
+
+## Cash Flow
+Cash flow from operations at Brightwave Systems was $530.6 million in 2024. Capital expenditure totalled $107.0 million. The board declared a dividend of $1.7 per share.
+
+## Segments
+By revenue contribution in 2024, Cloud Platform accounted for 38%, Analytics Suite for 26% and Support Services for 37%. Cloud Platform was the largest segment.
+
+## Risks
+Management identifies supply chain disruption as the principal risk facing Brightwave Systems in 2024. A secondary risk is customer concentration. Mitigation plans are reviewed each quarter by the audit committee.
+
+## Outlook
+Brightwave Systems expects revenue growth of 4.4% in the following year. Management guidance assumes stable demand and no major change in the regulatory environment.
+
+## Workforce
+At the end of 2024, Brightwave Systems employed 31,514 people. Training spend and retention programmes continued across all business lines.

@@ -1,0 +1,37 @@
+[
+  {
+    "question": "How much operating cash did Harborline Shipping generate in 2024?",
+    "answer": "Cash flow from operations at Harborline Shipping was $253.3 million in 2024.",
+    "top_source": "harborline_shipping_2024::Cash Flow",
+    "gold": "$253.3 million",
+    "latency_ms": 1.7
+  },
+  {
+    "question": "Aurelia Holdings biggest segment 2024",
+    "answer": "At the end of 2024, Aurelia Holdings employed 2,225 people.",
+    "top_source": "aurelia_holdings_2024::Workforce",
+    "gold": "Wealth Advisory",
+    "latency_ms": 1.76
+  },
+  {
+    "question": "What revenue growth does Evergreen Foods expect for the following year after 2023?",
+    "answer": "Evergreen Foods expects revenue growth of 10.6% in the following year.",
+    "top_source": "evergreen_foods_2023::Outlook",
+    "gold": "10.6%",
+    "latency_ms": 1.61
+  },
+  {
+    "question": "Aurelia Holdings number of employees 2024",
+    "answer": "At the end of 2024, Aurelia Holdings employed 2,225 people.",
+    "top_source": "aurelia_holdings_2024::Workforce",
+    "gold": "2,225",
+    "latency_ms": 1.66
+  },
+  {
+    "question": "How much operating cash did Aurelia Holdings generate in 2024?",
+    "answer": "Cash flow from operations at Aurelia Holdings was $413.8 million in 2024.",
+    "top_source": "aurelia_holdings_2024::Cash Flow",
+    "gold": "$413.8 million",
+    "latency_ms": 1.61
+  }
+]
