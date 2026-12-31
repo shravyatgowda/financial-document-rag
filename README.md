@@ -56,6 +56,10 @@ docker build -t financial-rag .
 docker run -p 8000:8000 financial-rag
 ```
 
+## LLM answer step (31 new questions, AI-written)
+
+BGE embeddings, metadata filter and Gemini 3.5 Flash-Lite: 26 correct, 5 answered NOT_FOUND, 0 answers with unsupported numbers. The number check does not verify non-numeric claims.
+
 ## Deploying a live endpoint
 The container is ready for any host (Render, Railway, Fly.io, Cloud Run). Add your live URL here after you deploy: `https://<your-service-url>/docs`.
 
