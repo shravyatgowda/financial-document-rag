@@ -60,6 +60,11 @@ docker run -p 8000:8000 financial-rag
 
 BGE embeddings, metadata filter and Gemini 3.5 Flash-Lite: 26 correct, 5 answered NOT_FOUND, 0 answers with unsupported numbers. The number check does not verify non-numeric claims.
 
+## Live demo
+
+https://financial-document-rag-vzxb.onrender.com/docs
+Free tier, so the first request may take about a minute. Data is synthetic.
+
 ## Deploying a live endpoint
 The container is ready for any host (Render, Railway, Fly.io, Cloud Run). Add your live URL here after you deploy: `https://<your-service-url>/docs`.
 
